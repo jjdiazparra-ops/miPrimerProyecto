@@ -1,1 +1,2 @@
 Aprender a programar full stuck
+Entender cómo funcionan las aplicaciones web
